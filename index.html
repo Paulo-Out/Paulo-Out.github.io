@@ -1,33 +1,34 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt" translate="no">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Paulo Domingos</title>
-<meta name="description" content="Página de apresentação de Paulo Domingos, de Angola.">
+<title>Paulo Domingos | Gestão e Marketing em Angola</title>
+<meta name="description" content="Paulo Domingos, estudante de Gestão e Marketing na Universidade Independente de Angola, com formação em gestão comercial e gestão de tráfego.">
 <style>
-body {
-  margin: 0;
-  min-height: 100vh;
-  text-align: center;
-  color: white;
-  background: #4A3B52 url("https://i.postimg.cc/ZKP2drz5/Retrato-Corporativo-com-Charme-Discreto.png") center / contain no-repeat;
-}
-.caixa { background: rgba(0,0,0,0.5); margin: 20px; padding: 15px; border-radius: 20px; }
+body { margin: 0; min-height: 100vh; text-align: center; color: white; background: #4A3B52; }
+img { display: block; width: 100%; max-width: 450px; margin: auto; }
+.caixa { background: rgba(0,0,0,0.5); max-width: 450px; margin: 20px auto; padding: 15px; border-radius: 20px; }
 button { background: white; color: #4A3B52; padding: 10px 20px; }
 </style>
 </head>
 <body>
 
+<img src="https://i.postimg.cc/ZKP2drz5/Retrato-Corporativo-com-Charme-Discreto.png" alt="Paulo Domingos">
+
 <div class="caixa" id="pagina1">
   <h1>Paulo Domingos</h1>
-  <p>Eu moro em Angola.</p>
+  <p>Estudante de Gestão e Marketing em Angola.</p>
   <button onclick="pagina1.hidden=true; pagina2.hidden=false">Ver mais sobre mim</button>
 </div>
 
 <div class="caixa" id="pagina2" hidden>
-  <h1>Sobre mim</h1>
-  <p>Estou a aprender a criar sites com o telemóvel.</p>
+  <h2>Sobre mim</h2>
+  <p>Sou Paulo Domingos, tenho 22 anos e estudo Gestão e Marketing na Universidade Independente de Angola.</p>
+  <h3>Formação profissional</h3>
+  <p>Gestão comercial<br>Gestão de tráfego</p>
+  <h3>Línguas</h3>
+  <p>Inglês (intermédio)<br>Francês (básico)</p>
   <button onclick="pagina2.hidden=true; pagina1.hidden=false">Voltar</button>
 </div>
 
